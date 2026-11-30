@@ -77134,8 +77134,8 @@
     {
       "entity_id": "ent_a5a1f87b",
       "model_id": "deepseek/deepseek-v4-pro",
-      "pricing_prompt": 8.9e-07,
-      "pricing_completion": 1.5069e-06,
+      "pricing_prompt": 6.1361e-07,
+      "pricing_completion": 1.5086e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -154369,8 +154369,8 @@
     {
       "entity_id": "ent_c03c1d3b",
       "model_id": "moonshotai/kimi-k2.7-code",
-      "pricing_prompt": 6e-07,
-      "pricing_completion": 3e-06,
+      "pricing_prompt": 6.3e-07,
+      "pricing_completion": 3.5e-06,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -158420,7 +158420,7 @@
       "entity_id": "ent_0e606587",
       "model_id": "z-ai/glm-5.2",
       "pricing_prompt": 7e-09,
-      "pricing_completion": 6.8e-06,
+      "pricing_completion": 5.8e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -176959,8 +176959,8 @@
     {
       "entity_id": "ent_d711a83a",
       "model_id": "tencent/hy3",
-      "pricing_prompt": 1.32e-07,
-      "pricing_completion": 5.28e-07,
+      "pricing_prompt": 8.25e-08,
+      "pricing_completion": 3.3e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -204484,8 +204484,8 @@
     {
       "entity_id": "ent_19ed6886",
       "model_id": "~deepseek/deepseek-v4-flash-latest",
-      "pricing_prompt": 4.56e-08,
-      "pricing_completion": 2.7e-07,
+      "pricing_prompt": 4.532e-08,
+      "pricing_completion": 1.3596e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -235249,8 +235249,8 @@
     {
       "entity_id": "ent_f66a9171",
       "model_id": "tencent/hy4-preview",
-      "pricing_prompt": 8.34e-07,
-      "pricing_completion": 2.501e-06,
+      "pricing_prompt": 7.506e-07,
+      "pricing_completion": 2.2509e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -294529,8 +294529,8 @@
     {
       "entity_id": "ent_300238f5",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
-      "pricing_prompt": 3e-07,
-      "pricing_completion": 1.2e-06,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -319354,8 +319354,8 @@
     {
       "entity_id": "ent_2e73c164",
       "model_id": "tencent/hy4-flash",
-      "pricing_prompt": 3.5e-08,
-      "pricing_completion": 1.405e-07,
+      "pricing_prompt": 7e-08,
+      "pricing_completion": 2.81e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -329338,6 +329338,171 @@
           "source_id": "litellm_global_map",
           "alias": "databricks/databricks-kimi-k3-1-pro-fast",
           "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_993194c9",
+      "model_id": "~google/gemini-hydrogen-latest",
+      "pricing_prompt": 1.5e-06,
+      "pricing_completion": 7.5e-06,
+      "modalities_in": "audio,file,image,text,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "~google/gemini-hydrogen-latest",
+          "provider": "~google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_75a18183",
+      "model_id": "~google/gemini-carbon-latest",
+      "pricing_prompt": 2e-06,
+      "pricing_completion": 1e-05,
+      "modalities_in": "audio,file,image,text,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "~google/gemini-carbon-latest",
+          "provider": "~google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_955ff8b0",
+      "model_id": "~google/gemini-neon-latest",
+      "pricing_prompt": 3e-06,
+      "pricing_completion": 1.5e-05,
+      "modalities_in": "audio,file,image,text,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "~google/gemini-neon-latest",
+          "provider": "~google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_e3db7102",
+      "model_id": "~moonshotai/kimi-pro-latest",
+      "pricing_prompt": 2.403e-07,
+      "pricing_completion": 8.1523e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "~moonshotai/kimi-pro-latest",
+          "provider": "~moonshotai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_0e297f15",
+      "model_id": "stepfun/step-5",
+      "pricing_prompt": 1e-06,
+      "pricing_completion": 2.7e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "stepfun/step-5",
+          "provider": "stepfun"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_579abd48",
+      "model_id": "inclusionai/ling-3.2-air",
+      "pricing_prompt": 5e-07,
+      "pricing_completion": 1e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "inclusionai/ling-3.2-air",
+          "provider": "inclusionai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_groq_groq_meta-models_muse-spark-open",
+      "model_id": "groq/meta-models/muse-spark-open",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "groq/meta-models/muse-spark-open",
+          "provider": "groq"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_groq_groq_minimaxai_minimax-m2.7",
+      "model_id": "groq/minimaxai/minimax-m2.7",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "groq/minimaxai/minimax-m2.7",
+          "provider": "groq"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_models_inkling-2-mini",
+      "model_id": "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 5e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_1bbe7a5c-d777-4f4b-9ed4-be0f015e6629",
+      "model_id": "Scout Signal: How agents are reshaping software engineering",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "provider": "Google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_1f74e63e-a39e-4b34-b3ba-8004eec012fe",
+      "model_id": "Scout Signal: We're rolling out a new model training control for Search Services History.",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "provider": "Google"
         }
       ]
     }
