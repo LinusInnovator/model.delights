@@ -430,8 +430,8 @@
     {
       "entity_id": "ent_e505754e",
       "model_id": "moonshotai/kimi-k2.5",
-      "pricing_prompt": 6e-07,
-      "pricing_completion": 3e-06,
+      "pricing_prompt": 5e-07,
+      "pricing_completion": 2.5e-06,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -217759,8 +217759,8 @@
     {
       "entity_id": "ent_9a37e279",
       "model_id": "deepseek/deepseek-v4-pro-0813",
-      "pricing_prompt": 1.11e-07,
-      "pricing_completion": 4.3e-06,
+      "pricing_prompt": 2.863e-07,
+      "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -226699,8 +226699,8 @@
     {
       "entity_id": "ent_929ab6bd",
       "model_id": "~z-ai/glm-latest",
-      "pricing_prompt": 4e-07,
-      "pricing_completion": 2.464e-06,
+      "pricing_prompt": 7e-07,
+      "pricing_completion": 2.2e-06,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -254329,7 +254329,7 @@
     {
       "entity_id": "ent_8b441a46",
       "model_id": "~deepseek/deepseek-pro-latest",
-      "pricing_prompt": 9.99e-08,
+      "pricing_prompt": 2.863e-07,
       "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
@@ -325264,8 +325264,8 @@
     {
       "entity_id": "ent_94094b71",
       "model_id": "xiaomi/mimo-v2.6-flash-mopd",
-      "pricing_prompt": 5e-07,
-      "pricing_completion": 1e-06,
+      "pricing_prompt": 2.5e-07,
+      "pricing_completion": 5e-07,
       "modalities_in": "text,image,video,audio",
       "modalities_out": "text",
       "events": [
@@ -332443,6 +332443,111 @@
           "source_id": "openrouter_models_api",
           "alias": "scaledown/toolcall:free",
           "provider": "scaledown"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_2039b711",
+      "model_id": "~recursive/flint-latest:free",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "~recursive/flint-latest:free",
+          "provider": "~recursive"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_8a88507e",
+      "model_id": "recursive/flint-v1.1:free",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "recursive/flint-v1.1:free",
+          "provider": "recursive"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_78558820",
+      "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "provider": "deepseek"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_2c6d2ca0",
+      "model_id": "~deepseek/deepseek-flash-latest:tee",
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "~deepseek/deepseek-flash-latest:tee",
+          "provider": "~deepseek"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_9c07728d",
+      "model_id": "~z-ai/glm-flash-latest:tee",
+      "pricing_prompt": 8e-08,
+      "pricing_completion": 5e-07,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "~z-ai/glm-flash-latest:tee",
+          "provider": "~z-ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_a60d86df",
+      "model_id": "z-ai/glm-5.3-flash:tee",
+      "pricing_prompt": 8e-08,
+      "pricing_completion": 5e-07,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "z-ai/glm-5.3-flash:tee",
+          "provider": "z-ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_together_ai_together_ai_stepfun-ai_Step-5",
+      "model_id": "together_ai/stepfun-ai/Step-5",
+      "pricing_prompt": 1e-06,
+      "pricing_completion": 2.7e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "together_ai/stepfun-ai/Step-5",
+          "provider": "together_ai"
         }
       ]
     }
