@@ -212524,8 +212524,8 @@
     {
       "entity_id": "ent_ef985c4e",
       "model_id": "sakana/sakana-namazu",
-      "pricing_prompt": 9.5e-07,
-      "pricing_completion": 4e-06,
+      "pricing_prompt": 1.9e-06,
+      "pricing_completion": 6e-06,
       "modalities_in": "text,image,file",
       "modalities_out": "text",
       "events": [
@@ -216244,8 +216244,8 @@
     {
       "entity_id": "ent_fc4c2219",
       "model_id": "nvidia/nemotron-3.5-lightning",
-      "pricing_prompt": 7e-08,
-      "pricing_completion": 2e-07,
+      "pricing_prompt": 6e-08,
+      "pricing_completion": 1.6e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -226699,8 +226699,8 @@
     {
       "entity_id": "ent_929ab6bd",
       "model_id": "~z-ai/glm-latest",
-      "pricing_prompt": 7e-07,
-      "pricing_completion": 2.2e-06,
+      "pricing_prompt": 1.2e-06,
+      "pricing_completion": 4e-06,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -278434,8 +278434,8 @@
     {
       "entity_id": "ent_147f864c",
       "model_id": "inclusionai/ling-3.1-flash",
-      "pricing_prompt": 6e-08,
-      "pricing_completion": 1.8e-07,
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 9e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -310399,8 +310399,8 @@
     {
       "entity_id": "ent_0b946aa5",
       "model_id": "ricursiveai/ripple-65b-preview",
-      "pricing_prompt": 1e-07,
-      "pricing_completion": 3e-07,
+      "pricing_prompt": 2e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -332548,6 +332548,51 @@
           "source_id": "litellm_global_map",
           "alias": "together_ai/stepfun-ai/Step-5",
           "provider": "together_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_dc401ea8",
+      "model_id": "minimax/minimax-m4",
+      "pricing_prompt": 8e-07,
+      "pricing_completion": 3.1e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "minimax/minimax-m4",
+          "provider": "minimax"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_3316d941-6343-480d-872b-2e77f22696cc",
+      "model_id": "Scout Signal: Introducing mid-conversation instructions in the Gemini API",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "provider": "Google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_afb930cb-70e6-4a7b-b093-546f52ee4611",
+      "model_id": "Scout Signal: 3 Gemini holiday trends \u2014 and prompts to try",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "provider": "Google"
         }
       ]
     }
