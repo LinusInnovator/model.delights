@@ -910,8 +910,8 @@
     {
       "entity_id": "ent_70ff3d8f",
       "model_id": "amazon/nova-2-lite-v1",
-      "pricing_prompt": 3e-07,
-      "pricing_completion": 2.5e-06,
+      "pricing_prompt": 3.3e-07,
+      "pricing_completion": 2.75e-06,
       "modalities_in": "text,image,video,file",
       "modalities_out": "text",
       "events": [
@@ -1030,8 +1030,8 @@
     {
       "entity_id": "ent_3d98af09",
       "model_id": "deepseek/deepseek-v3.2",
-      "pricing_prompt": 2.59e-07,
-      "pricing_completion": 8e-07,
+      "pricing_prompt": 2.6e-07,
+      "pricing_completion": 3.8e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -2275,8 +2275,8 @@
     {
       "entity_id": "ent_8c2a7ed0",
       "model_id": "openai/gpt-oss-120b",
-      "pricing_prompt": 5e-08,
-      "pricing_completion": 2.5e-07,
+      "pricing_prompt": 9e-08,
+      "pricing_completion": 3.6e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -68074,8 +68074,8 @@
     {
       "entity_id": "ent_b2e6a583",
       "model_id": "moonshotai/kimi-k2.6",
-      "pricing_prompt": 6.5e-07,
-      "pricing_completion": 3.41e-06,
+      "pricing_prompt": 9.5e-07,
+      "pricing_completion": 4e-06,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -77134,8 +77134,8 @@
     {
       "entity_id": "ent_a5a1f87b",
       "model_id": "deepseek/deepseek-v4-pro",
-      "pricing_prompt": 8.88188e-07,
-      "pricing_completion": 1.5082e-06,
+      "pricing_prompt": 6.3558e-07,
+      "pricing_completion": 1.578e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -334558,6 +334558,66 @@
           "source_id": "arxiv_cs_ai",
           "alias": "https://arxiv.org/abs/2612.04027",
           "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_558bd3f2",
+      "model_id": "anthropic/claude-mythos-5.2",
+      "pricing_prompt": 8e-06,
+      "pricing_completion": 4e-05,
+      "modalities_in": "text,image,file",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "anthropic/claude-mythos-5.2",
+          "provider": "anthropic"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_329f52b9",
+      "model_id": "openai/gpt-5.6-cyber",
+      "pricing_prompt": 1.25e-05,
+      "pricing_completion": 7.5e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "openai/gpt-5.6-cyber",
+          "provider": "openai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_03378596",
+      "model_id": "anthropic/claude-mythos-5",
+      "pricing_prompt": 1e-05,
+      "pricing_completion": 5e-05,
+      "modalities_in": "text,image,file",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "anthropic/claude-mythos-5",
+          "provider": "anthropic"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_553b0c0a",
+      "model_id": "anthropic/claude-mythos-5.1",
+      "pricing_prompt": 1e-05,
+      "pricing_completion": 5e-05,
+      "modalities_in": "text,image,file",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "anthropic/claude-mythos-5.1",
+          "provider": "anthropic"
         }
       ]
     }
