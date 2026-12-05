@@ -1030,8 +1030,8 @@
     {
       "entity_id": "ent_3d98af09",
       "model_id": "deepseek/deepseek-v3.2",
-      "pricing_prompt": 2.6e-07,
-      "pricing_completion": 3.8e-07,
+      "pricing_prompt": 2.59e-07,
+      "pricing_completion": 8e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -5140,8 +5140,8 @@
     {
       "entity_id": "ent_2a56479f",
       "model_id": "gryphe/mythomax-l2-13b",
-      "pricing_prompt": 3e-07,
-      "pricing_completion": 5e-07,
+      "pricing_prompt": 8e-08,
+      "pricing_completion": 1.1e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -77134,8 +77134,8 @@
     {
       "entity_id": "ent_a5a1f87b",
       "model_id": "deepseek/deepseek-v4-pro",
-      "pricing_prompt": 6.3558e-07,
-      "pricing_completion": 1.578e-06,
+      "pricing_prompt": 4.8348e-07,
+      "pricing_completion": 1.5851e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -78844,8 +78844,8 @@
     {
       "entity_id": "ent_fbbee847",
       "model_id": "qwen/qwen3.6-35b-a3b",
-      "pricing_prompt": 1e-07,
-      "pricing_completion": 8.9e-07,
+      "pricing_prompt": 1.02e-07,
+      "pricing_completion": 7.65e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -176959,8 +176959,8 @@
     {
       "entity_id": "ent_d711a83a",
       "model_id": "tencent/hy3",
-      "pricing_prompt": 8.25e-08,
-      "pricing_completion": 3.3e-07,
+      "pricing_prompt": 1.32e-07,
+      "pricing_completion": 5.28e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -235249,8 +235249,8 @@
     {
       "entity_id": "ent_f66a9171",
       "model_id": "tencent/hy4-preview",
-      "pricing_prompt": 7.506e-07,
-      "pricing_completion": 2.2509e-06,
+      "pricing_prompt": 8.34e-07,
+      "pricing_completion": 2.501e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 7.5e-08,
-      "pricing_completion": 3e-07,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -310354,8 +310354,8 @@
     {
       "entity_id": "ent_ef06a2f2",
       "model_id": "tencent/hy4",
-      "pricing_prompt": 4.17e-07,
-      "pricing_completion": 1.2505e-06,
+      "pricing_prompt": 8.34e-07,
+      "pricing_completion": 2.501e-06,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -334618,6 +334618,21 @@
           "source_id": "openrouter_models_api",
           "alias": "anthropic/claude-mythos-5.1",
           "provider": "anthropic"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_6bd1aec9",
+      "model_id": "stealth/tinsel-alpha",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text,image,video,file,audio",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "stealth/tinsel-alpha",
+          "provider": "stealth"
         }
       ]
     }
