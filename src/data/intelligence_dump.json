@@ -53494,8 +53494,8 @@
     {
       "entity_id": "ent_5e797b2a",
       "model_id": "z-ai/glm-5.1",
-      "pricing_prompt": 1.4e-06,
-      "pricing_completion": 4.4e-06,
+      "pricing_prompt": 7.644e-07,
+      "pricing_completion": 2.4024e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -77134,8 +77134,8 @@
     {
       "entity_id": "ent_a5a1f87b",
       "model_id": "deepseek/deepseek-v4-pro",
-      "pricing_prompt": 8.9e-07,
-      "pricing_completion": 1.585e-06,
+      "pricing_prompt": 6.5417e-07,
+      "pricing_completion": 1.5722e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -139939,8 +139939,8 @@
     {
       "entity_id": "ent_9680d7cf",
       "model_id": "qwen/qwen3.7-plus",
-      "pricing_prompt": 3.2e-07,
-      "pricing_completion": 1.28e-06,
+      "pricing_prompt": 2.208e-07,
+      "pricing_completion": 8.808e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -176959,8 +176959,8 @@
     {
       "entity_id": "ent_d711a83a",
       "model_id": "tencent/hy3",
-      "pricing_prompt": 1.32e-07,
-      "pricing_completion": 5.28e-07,
+      "pricing_prompt": 8.25e-08,
+      "pricing_completion": 3.3e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -217759,7 +217759,7 @@
     {
       "entity_id": "ent_9a37e279",
       "model_id": "deepseek/deepseek-v4-pro-0813",
-      "pricing_prompt": 3e-07,
+      "pricing_prompt": 1.259e-07,
       "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
@@ -235204,8 +235204,8 @@
     {
       "entity_id": "ent_ecd7dd16",
       "model_id": "z-ai/glm-5.3-flash",
-      "pricing_prompt": 3.56e-08,
-      "pricing_completion": 8.15e-08,
+      "pricing_prompt": 1.05e-07,
+      "pricing_completion": 3.4e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -254329,7 +254329,7 @@
     {
       "entity_id": "ent_8b441a46",
       "model_id": "~deepseek/deepseek-pro-latest",
-      "pricing_prompt": 3e-07,
+      "pricing_prompt": 1.259e-07,
       "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -323389,8 +323389,8 @@
     {
       "entity_id": "ent_76cb1571",
       "model_id": "thinkingmachines/inkling-2-mini",
-      "pricing_prompt": 2.475e-08,
-      "pricing_completion": 9.9e-08,
+      "pricing_prompt": 6e-08,
+      "pricing_completion": 2.4e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -334684,8 +334684,8 @@
     {
       "entity_id": "ent_d1210509",
       "model_id": "z-ai/glm-5.1:tee",
-      "pricing_prompt": 8.5e-07,
-      "pricing_completion": 2.75e-06,
+      "pricing_prompt": 7.65e-07,
+      "pricing_completion": 2.475e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -336343,6 +336343,141 @@
           "source_id": "openrouter_models_api",
           "alias": "google/gemini-3.1-flash-lite-image:batch",
           "provider": "google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_3ce1d986",
+      "model_id": "google/gemini-nano-banana-3",
+      "pricing_prompt": 1.5e-06,
+      "pricing_completion": 7.5e-06,
+      "modalities_in": "image,text",
+      "modalities_out": "image,text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "google/gemini-nano-banana-3",
+          "provider": "google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_b131a18c",
+      "model_id": "meta/muse-ember-1.1:free",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text,image,video,file,audio",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "meta/muse-ember-1.1:free",
+          "provider": "meta"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_2490cf7f",
+      "model_id": "amazon/ergo-1.0:tee",
+      "pricing_prompt": 7.65e-07,
+      "pricing_completion": 2.385e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "amazon/ergo-1.0:tee",
+          "provider": "amazon"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_e75f1082",
+      "model_id": "qwen/qwen3.8-27b:tee",
+      "pricing_prompt": 3.4e-08,
+      "pricing_completion": 1.25e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "qwen/qwen3.8-27b:tee",
+          "provider": "qwen"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_6640d033",
+      "model_id": "qwen/qwen3.6-27b:tee",
+      "pricing_prompt": 2.49e-07,
+      "pricing_completion": 2.43e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "qwen/qwen3.6-27b:tee",
+          "provider": "qwen"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_9c3e0d24",
+      "model_id": "google/gemma-4-31b-it:tee",
+      "pricing_prompt": 9.6e-08,
+      "pricing_completion": 2.96e-07,
+      "modalities_in": "image,text,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "google/gemma-4-31b-it:tee",
+          "provider": "google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_c9bbc4cf",
+      "model_id": "qwen/qwen3.5-27b:tee",
+      "pricing_prompt": 1.8e-07,
+      "pricing_completion": 1.5e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "qwen/qwen3.5-27b:tee",
+          "provider": "qwen"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_225c24d5-e5fd-4915-883d-28ec7b858a66",
+      "model_id": "Scout Signal: Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "provider": "Google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_0a93a709-bdb4-4bc9-a04e-e6a6b3c8c240",
+      "model_id": "Scout Signal: See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "provider": "Google"
         }
       ]
     }
