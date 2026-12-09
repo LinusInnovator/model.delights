@@ -49294,8 +49294,8 @@
     {
       "entity_id": "ent_1696e0b6",
       "model_id": "google/gemma-4-26b-a4b-it",
-      "pricing_prompt": 9e-08,
-      "pricing_completion": 2.7e-07,
+      "pricing_prompt": 4.455e-08,
+      "pricing_completion": 1.6335e-07,
       "modalities_in": "image,text,video",
       "modalities_out": "text",
       "events": [
@@ -53494,8 +53494,8 @@
     {
       "entity_id": "ent_5e797b2a",
       "model_id": "z-ai/glm-5.1",
-      "pricing_prompt": 1.4e-06,
-      "pricing_completion": 4.4e-06,
+      "pricing_prompt": 9.394e-07,
+      "pricing_completion": 2.9524e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -77134,8 +77134,8 @@
     {
       "entity_id": "ent_a5a1f87b",
       "model_id": "deepseek/deepseek-v4-pro",
-      "pricing_prompt": 8.9e-07,
-      "pricing_completion": 1.5069e-06,
+      "pricing_prompt": 6.7614e-07,
+      "pricing_completion": 1.5498e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -176959,8 +176959,8 @@
     {
       "entity_id": "ent_d711a83a",
       "model_id": "tencent/hy3",
-      "pricing_prompt": 1.32e-07,
-      "pricing_completion": 5.28e-07,
+      "pricing_prompt": 8.25e-08,
+      "pricing_completion": 3.3e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -190714,8 +190714,8 @@
     {
       "entity_id": "ent_7d808c08",
       "model_id": "thinkingmachines/inkling",
-      "pricing_prompt": 1e-06,
-      "pricing_completion": 4.05e-06,
+      "pricing_prompt": 1.25e-06,
+      "pricing_completion": 5.0625e-06,
       "modalities_in": "text,image,audio",
       "modalities_out": "text",
       "events": [
@@ -217759,7 +217759,7 @@
     {
       "entity_id": "ent_9a37e279",
       "model_id": "deepseek/deepseek-v4-pro-0813",
-      "pricing_prompt": 2.956e-07,
+      "pricing_prompt": 1.294e-07,
       "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
@@ -254329,7 +254329,7 @@
     {
       "entity_id": "ent_8b441a46",
       "model_id": "~deepseek/deepseek-pro-latest",
-      "pricing_prompt": 2.956e-07,
+      "pricing_prompt": 1.294e-07,
       "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -336395,7 +336395,7 @@
       "entity_id": "ent_e75f1082",
       "model_id": "qwen/qwen3.8-27b:tee",
       "pricing_prompt": 3.4e-08,
-      "pricing_completion": 1.25e-06,
+      "pricing_completion": 1.44e-06,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -336440,7 +336440,7 @@
       "entity_id": "ent_c9bbc4cf",
       "model_id": "qwen/qwen3.5-27b:tee",
       "pricing_prompt": 1.8e-07,
-      "pricing_completion": 1.5e-06,
+      "pricing_completion": 1.725e-06,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -337048,6 +337048,126 @@
           "source_id": "arxiv_cs_ai",
           "alias": "https://arxiv.org/abs/2612.02737",
           "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_64a4ebd1",
+      "model_id": "alibaba/happy-wan/reference-to-video",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "image,text",
+      "modalities_out": "video",
+      "events": [
+        {
+          "source_id": "fal_models_api",
+          "alias": "alibaba/happy-wan/reference-to-video",
+          "provider": "fal.ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_2e3684ee",
+      "model_id": "alibaba/happy-wan/image-to-video",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "image,text",
+      "modalities_out": "video",
+      "events": [
+        {
+          "source_id": "fal_models_api",
+          "alias": "alibaba/happy-wan/image-to-video",
+          "provider": "fal.ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_11c9492b",
+      "model_id": "alibaba/happy-wan/text-to-video",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "video",
+      "events": [
+        {
+          "source_id": "fal_models_api",
+          "alias": "alibaba/happy-wan/text-to-video",
+          "provider": "fal.ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_3cf47f5c",
+      "model_id": "google/nano-banana-3/edit",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "image,text",
+      "modalities_out": "image",
+      "events": [
+        {
+          "source_id": "fal_models_api",
+          "alias": "google/nano-banana-3/edit",
+          "provider": "fal.ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_a8cfdadb",
+      "model_id": "google/nano-banana-3",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "image",
+      "events": [
+        {
+          "source_id": "fal_models_api",
+          "alias": "google/nano-banana-3",
+          "provider": "fal.ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_bb1ee473",
+      "model_id": "alibaba/happy-wan/edit-video",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "image,text",
+      "modalities_out": "video",
+      "events": [
+        {
+          "source_id": "fal_models_api",
+          "alias": "alibaba/happy-wan/edit-video",
+          "provider": "fal.ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_databricks-glm-5-4",
+      "model_id": "databricks/databricks-glm-5-4",
+      "pricing_prompt": 1.4e-06,
+      "pricing_completion": 4.39999e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/databricks-glm-5-4",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_glm-5p3-flex-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot",
+      "pricing_prompt": 3.5e-07,
+      "pricing_completion": 1.1e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot",
+          "provider": "fireworks_ai"
         }
       ]
     }
