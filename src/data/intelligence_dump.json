@@ -2365,8 +2365,8 @@
     {
       "entity_id": "ent_3fd72869",
       "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
-      "pricing_prompt": 7e-08,
-      "pricing_completion": 2.8e-07,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -2545,8 +2545,8 @@
     {
       "entity_id": "ent_50fa6971",
       "model_id": "qwen/qwen3-235b-a22b-2507",
-      "pricing_prompt": 1.4e-07,
-      "pricing_completion": 8e-07,
+      "pricing_prompt": 9e-08,
+      "pricing_completion": 5.5e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -49294,8 +49294,8 @@
     {
       "entity_id": "ent_1696e0b6",
       "model_id": "google/gemma-4-26b-a4b-it",
-      "pricing_prompt": 4.455e-08,
-      "pricing_completion": 1.6335e-07,
+      "pricing_prompt": 9e-08,
+      "pricing_completion": 2.7e-07,
       "modalities_in": "image,text,video",
       "modalities_out": "text",
       "events": [
@@ -53494,8 +53494,8 @@
     {
       "entity_id": "ent_5e797b2a",
       "model_id": "z-ai/glm-5.1",
-      "pricing_prompt": 7.644e-07,
-      "pricing_completion": 2.4024e-06,
+      "pricing_prompt": 1.4e-06,
+      "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -77134,8 +77134,8 @@
     {
       "entity_id": "ent_a5a1f87b",
       "model_id": "deepseek/deepseek-v4-pro",
-      "pricing_prompt": 6.5417e-07,
-      "pricing_completion": 1.5722e-06,
+      "pricing_prompt": 8.9e-07,
+      "pricing_completion": 1.5069e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -141649,8 +141649,8 @@
     {
       "entity_id": "ent_87d95fb3",
       "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "pricing_prompt": 2.5e-07,
-      "pricing_completion": 2e-06,
+      "pricing_prompt": 6e-07,
+      "pricing_completion": 2.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -176959,8 +176959,8 @@
     {
       "entity_id": "ent_d711a83a",
       "model_id": "tencent/hy3",
-      "pricing_prompt": 8.25e-08,
-      "pricing_completion": 3.3e-07,
+      "pricing_prompt": 1.32e-07,
+      "pricing_completion": 5.28e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -217759,7 +217759,7 @@
     {
       "entity_id": "ent_9a37e279",
       "model_id": "deepseek/deepseek-v4-pro-0813",
-      "pricing_prompt": 1.259e-07,
+      "pricing_prompt": 2.956e-07,
       "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
@@ -235204,8 +235204,8 @@
     {
       "entity_id": "ent_ecd7dd16",
       "model_id": "z-ai/glm-5.3-flash",
-      "pricing_prompt": 1.05e-07,
-      "pricing_completion": 3.4e-07,
+      "pricing_prompt": 4.2e-08,
+      "pricing_completion": 1.84e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -254329,7 +254329,7 @@
     {
       "entity_id": "ent_8b441a46",
       "model_id": "~deepseek/deepseek-pro-latest",
-      "pricing_prompt": 1.259e-07,
+      "pricing_prompt": 2.956e-07,
       "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 7.5e-08,
-      "pricing_completion": 3e-07,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -332599,8 +332599,8 @@
     {
       "entity_id": "ent_6cbbe98a",
       "model_id": "qwen/qwen4-35b-a3b",
-      "pricing_prompt": 6e-08,
-      "pricing_completion": 3.6e-07,
+      "pricing_prompt": 2.4e-08,
+      "pricing_completion": 1.44e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -334684,8 +334684,8 @@
     {
       "entity_id": "ent_d1210509",
       "model_id": "z-ai/glm-5.1:tee",
-      "pricing_prompt": 7.65e-07,
-      "pricing_completion": 2.475e-06,
+      "pricing_prompt": 9.4e-07,
+      "pricing_completion": 2.95e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -336478,6 +336478,576 @@
           "source_id": "google_ai_blog",
           "alias": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
           "provider": "Google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_a954967e-6c3f-466c-8120-6efa9873badb",
+      "model_id": "Emerging Research: Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11759",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_502685bb-73f6-4217-81d4-af3f1a9cc180",
+      "model_id": "Emerging Research: Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11771",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_63c0dbbf-e8f7-4f91-846e-528a8fba56de",
+      "model_id": "Emerging Research: Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11820",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_72ecaeaa-b385-47f2-92eb-b166e000197e",
+      "model_id": "Emerging Research: Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11826",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_f2bb2f61-385e-4b6b-a479-ace39bd23db6",
+      "model_id": "Emerging Research: Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11870",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_08db3fb6-4d4b-496e-9c3d-a3cb1201f83e",
+      "model_id": "Emerging Research: Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.02142",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_ad506a12-ab6b-4a72-a2e4-5704961e9a64",
+      "model_id": "Emerging Research: STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11738",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_7f545f03-fe92-4c4e-84b2-136c08c3a54d",
+      "model_id": "Emerging Research: Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11742",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_2de9ec9d-6d32-4af8-ab2f-8db82e3bacbf",
+      "model_id": "Emerging Research: Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11745",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_691fa45b-13f0-4762-9c9c-82207f572c54",
+      "model_id": "Emerging Research: PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11746",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_7d0943eb-10a9-46da-8a4e-cf8b88c20ac1",
+      "model_id": "Emerging Research: IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11747",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_70a588da-cf12-4dd0-8a53-eeabfe80566d",
+      "model_id": "Emerging Research: A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11748",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_7a6baf78-4a48-4926-88c9-0d87ade273d8",
+      "model_id": "Emerging Research: NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11756",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_01c1a643-7771-4ca9-9ab8-cbd63a0c34d7",
+      "model_id": "Emerging Research: Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11767",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_2d9693b9-86e9-45e9-9ff6-eeab8c9800e9",
+      "model_id": "Emerging Research: Interpretable Specifications for Sequential Refinement of LLM Output",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11784",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_f20b71a5-58c0-441b-90ea-1592abee6ec8",
+      "model_id": "Emerging Research: fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11785",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_cae4e4fb-c2cb-4d08-80e9-8023e5d2eb15",
+      "model_id": "Emerging Research: Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11787",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_9674f564-cd3c-46bd-825a-8301143a0bcc",
+      "model_id": "Emerging Research: Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11792",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_303a3599-b8f8-40f3-9191-8376d02c380d",
+      "model_id": "Emerging Research: ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11808",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_78b8895d-8203-46e3-9162-9115d2da21bd",
+      "model_id": "Emerging Research: Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11831",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_dbacc8cd-6509-49b2-9454-77f363f9cbb5",
+      "model_id": "Emerging Research: Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11850",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_11887cdd-9a04-42e7-8142-ccff88cb9382",
+      "model_id": "Emerging Research: Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.11863",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_c3746c8e-592e-405f-9d2c-b35c9ecfe199",
+      "model_id": "Emerging Research: A Survey on Multimodal Benchmarks: In the Era of Large AI Models",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2409.18142",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_6ac8ca87-4a93-4e7b-a97c-fa58cf82679e",
+      "model_id": "Emerging Research: The Automated but Risky Game: Modeling and Benchmarking LLM-Based Agent-to-Agent Negotiations and Transactions in Consumer Markets",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2506.00073",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_ffa69896-8638-4699-b91c-6e11a28d1845",
+      "model_id": "Emerging Research: Transferring Vision-Language-Action Models to Industry Applications: Architectures, Performance, and Challenges",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2509.23121",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_5c4050be-829a-4183-b0f9-46fc7698f8f6",
+      "model_id": "Emerging Research: VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2611.38363",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_08ff516f-e519-47e6-aae6-1297f9c99fa4",
+      "model_id": "Emerging Research: Plausible but Ungrounded: Etiology, Detection and Verification Limits of LLM Hallucination",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2611.39468",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_8447574b-354e-4301-9b21-07b24a2e214f",
+      "model_id": "Emerging Research: Downstream Transfer of Scaling in Molecular Language Models",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.10613",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_88073a03-bfee-4bb2-958f-d2a58e48f0a4",
+      "model_id": "Emerging Research: TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2511.05269",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_44502fd7-3b80-4afa-ae51-0ddca952873b",
+      "model_id": "Emerging Research: ML Compass: Navigating Capability, Cost, and Compliance Trade-offs in AI Model Deployment",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2512.23487",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_ea606af3-2360-4532-8a30-cd014a6f4a93",
+      "model_id": "Emerging Research: CR4T: Rewrite-Based Guardrails for Adolescent LLM Safety",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2605.21609",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_afa94490-8935-45a1-8004-89666c1a4b67",
+      "model_id": "Emerging Research: Toward a Graded Measure of Belief Stability in Large Language Models",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2609.34158",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_464416e0-5c37-4d00-bec9-6b66e88eecb9",
+      "model_id": "Emerging Research: Summarize Before Grounding: Query-Guided Chunk Condensation for Long-Video Temporal Grounding",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2609.34598",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_925f632e-0c20-47d1-9f92-32d0d6753b82",
+      "model_id": "Emerging Research: LoopHIL: Looping Hardware into LLM-assisted Agents for Wireless Embedded Systems",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2610.24231",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_b9d1507c-ce20-43eb-a89e-ed6dcb1c51db",
+      "model_id": "Emerging Research: LLMs Exposed: Innovation, Reproducibility, and Transparency in Technical Reports",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2611.20003",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_505a57db-1871-4b68-b252-5ac15e1c3c7c",
+      "model_id": "Emerging Research: A Theoretical Perspective on Denoising Diffusion Probabilistic Models: The Denoising Process as an Exact Reverse-Time Diffusion",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2611.39256",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_612a4a2e-6ce4-4b98-8579-c7953e35d392",
+      "model_id": "Emerging Research: Gravis: Embodied-Native Pretraining for Generalizable World Action Models",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2611.40617",
+          "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_3cf1bf7a-1e10-40e3-a33d-543b6e4c87e4",
+      "model_id": "Emerging Research: MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "arxiv_cs_ai",
+          "alias": "https://arxiv.org/abs/2612.02737",
+          "provider": "arXiv"
         }
       ]
     }
