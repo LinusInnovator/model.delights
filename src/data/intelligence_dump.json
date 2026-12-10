@@ -49294,8 +49294,8 @@
     {
       "entity_id": "ent_1696e0b6",
       "model_id": "google/gemma-4-26b-a4b-it",
-      "pricing_prompt": 4.455e-08,
-      "pricing_completion": 1.6335e-07,
+      "pricing_prompt": 9e-08,
+      "pricing_completion": 2.7e-07,
       "modalities_in": "image,text,video",
       "modalities_out": "text",
       "events": [
@@ -53494,8 +53494,8 @@
     {
       "entity_id": "ent_5e797b2a",
       "model_id": "z-ai/glm-5.1",
-      "pricing_prompt": 9.394e-07,
-      "pricing_completion": 2.9524e-06,
+      "pricing_prompt": 1.4e-06,
+      "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -77134,8 +77134,8 @@
     {
       "entity_id": "ent_a5a1f87b",
       "model_id": "deepseek/deepseek-v4-pro",
-      "pricing_prompt": 6.7614e-07,
-      "pricing_completion": 1.5498e-06,
+      "pricing_prompt": 8.9e-07,
+      "pricing_completion": 1.5069e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -141649,8 +141649,8 @@
     {
       "entity_id": "ent_87d95fb3",
       "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "pricing_prompt": 6e-07,
-      "pricing_completion": 2.4e-06,
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -176959,8 +176959,8 @@
     {
       "entity_id": "ent_d711a83a",
       "model_id": "tencent/hy3",
-      "pricing_prompt": 8.25e-08,
-      "pricing_completion": 3.3e-07,
+      "pricing_prompt": 1.32e-07,
+      "pricing_completion": 5.28e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -217759,7 +217759,7 @@
     {
       "entity_id": "ent_9a37e279",
       "model_id": "deepseek/deepseek-v4-pro-0813",
-      "pricing_prompt": 1.294e-07,
+      "pricing_prompt": 2.967e-07,
       "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
@@ -235204,8 +235204,8 @@
     {
       "entity_id": "ent_ecd7dd16",
       "model_id": "z-ai/glm-5.3-flash",
-      "pricing_prompt": 4.2e-08,
-      "pricing_completion": 1.84e-07,
+      "pricing_prompt": 1.05e-07,
+      "pricing_completion": 3.4e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -254329,7 +254329,7 @@
     {
       "entity_id": "ent_8b441a46",
       "model_id": "~deepseek/deepseek-pro-latest",
-      "pricing_prompt": 1.294e-07,
+      "pricing_prompt": 2.967e-07,
       "pricing_completion": 4.4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 7.5e-08,
-      "pricing_completion": 3e-07,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -336395,7 +336395,7 @@
       "entity_id": "ent_e75f1082",
       "model_id": "qwen/qwen3.8-27b:tee",
       "pricing_prompt": 3.4e-08,
-      "pricing_completion": 1.44e-06,
+      "pricing_completion": 1.25e-06,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -336440,7 +336440,7 @@
       "entity_id": "ent_c9bbc4cf",
       "model_id": "qwen/qwen3.5-27b:tee",
       "pricing_prompt": 1.8e-07,
-      "pricing_completion": 1.725e-06,
+      "pricing_completion": 1.5e-06,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -337168,6 +337168,276 @@
           "source_id": "litellm_global_map",
           "alias": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot",
           "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_ember-1-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/ember-1-spot",
+      "pricing_prompt": 1.5e-06,
+      "pricing_completion": 7.5e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/ember-1-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_kimi-k3p1-pro-us-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
+      "pricing_prompt": 1.25e-06,
+      "pricing_completion": 6.25e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_nemotron-3-ultra-nvfp4-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_kimi-k3-us-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3-us-spot",
+      "pricing_prompt": 2.25e-06,
+      "pricing_completion": 1.125e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/kimi-k3-us-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_glm-5p3-us-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-us-spot",
+      "pricing_prompt": 1.05e-06,
+      "pricing_completion": 3.3e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/glm-5p3-us-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_glm-5p3-flash-flex-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot",
+      "pricing_prompt": 3.75e-08,
+      "pricing_completion": 1.25e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_glm-5p3-flash-us-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot",
+      "pricing_prompt": 1.125e-07,
+      "pricing_completion": 3.75e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_glm-5p3-flash-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot",
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 2.5e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_deepseek-v4p1-flash-us-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot",
+      "pricing_prompt": 2.25e-07,
+      "pricing_completion": 9e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_nemotron-lightning-3p5-30b-a3b-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
+      "pricing_prompt": 2.5e-08,
+      "pricing_completion": 1e-07,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_muse-spark-open-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-spot",
+      "pricing_prompt": 6.25e-07,
+      "pricing_completion": 2.125e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_deepseek-v4p1-flash-1017-flex-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_deepseek-v4p1-flash-1017-us-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
+      "pricing_prompt": 2.25e-07,
+      "pricing_completion": 9e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_kimi-k3p1-pro-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot",
+      "pricing_prompt": 1e-06,
+      "pricing_completion": 5e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_qwen4-max-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/qwen4-max-spot",
+      "pricing_prompt": 7.5e-07,
+      "pricing_completion": 2.25e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/qwen4-max-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_hy4-flash-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/hy4-flash-spot",
+      "pricing_prompt": 3.5e-08,
+      "pricing_completion": 1.405e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/hy4-flash-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_inkling-2-mini-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot",
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 2.5e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_8ad898d8-e485-42d7-ac0f-51b9fdcb3a00",
+      "model_id": "Scout Signal: Try your Google AI Ultra plan in eligible coding agents",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "provider": "Google"
         }
       ]
     }
