@@ -220864,8 +220864,8 @@
     {
       "entity_id": "ent_74823239",
       "model_id": "qwen/qwen3.8-27b",
-      "pricing_prompt": 4.5e-07,
-      "pricing_completion": 3e-06,
+      "pricing_prompt": 4e-08,
+      "pricing_completion": 1.35e-06,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -294529,8 +294529,8 @@
     {
       "entity_id": "ent_300238f5",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
-      "pricing_prompt": 4.5e-08,
-      "pricing_completion": 2.5e-07,
+      "pricing_prompt": 1e-07,
+      "pricing_completion": 4e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -323404,8 +323404,8 @@
     {
       "entity_id": "ent_c790fdb4",
       "model_id": "radixark/daisyrose-27b",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 1.875e-06,
+      "pricing_prompt": 2e-07,
+      "pricing_completion": 2.5e-06,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -349498,6 +349498,66 @@
           "source_id": "litellm_global_map",
           "alias": "databricks/system.ai.typesafeai-jev-1-16-0",
           "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_c04ab3bd",
+      "model_id": "mistralai/mistral-5-flash",
+      "pricing_prompt": 1.05e-07,
+      "pricing_completion": 3e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "mistralai/mistral-5-flash",
+          "provider": "mistralai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_7053f576",
+      "model_id": "mistralai/mistral-5-nano",
+      "pricing_prompt": 5.25e-08,
+      "pricing_completion": 1.5e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "mistralai/mistral-5-nano",
+          "provider": "mistralai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_deepseek-v4p1-flash-1214-flex",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_263c01a4-3193-45a4-b391-640d453a8eab",
+      "model_id": "Scout Signal: Introducing EmbeddingGemma for Biomedicine",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "provider": "Google"
         }
       ]
     }
