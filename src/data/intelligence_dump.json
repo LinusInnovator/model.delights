@@ -332599,8 +332599,8 @@
     {
       "entity_id": "ent_6cbbe98a",
       "model_id": "qwen/qwen4-35b-a3b",
-      "pricing_prompt": 6e-08,
-      "pricing_completion": 3.6e-07,
+      "pricing_prompt": 2e-08,
+      "pricing_completion": 1.5e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -351688,6 +351688,66 @@
           "source_id": "litellm_global_map",
           "alias": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
           "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_2e7b8b81",
+      "model_id": "moonshotai/kimi-k3:tee",
+      "pricing_prompt": 1.85e-06,
+      "pricing_completion": 9.5e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "moonshotai/kimi-k3:tee",
+          "provider": "moonshotai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_c321f345",
+      "model_id": "~moonshotai/kimi-latest:tee",
+      "pricing_prompt": 1.85e-06,
+      "pricing_completion": 9.5e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "~moonshotai/kimi-latest:tee",
+          "provider": "~moonshotai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_databricks-deepseek-v4-1-flash-1214-fast",
+      "model_id": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_aad4565c-08bb-4df1-8baf-ced4cb423f4b",
+      "model_id": "Scout Signal: Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "provider": "Google"
         }
       ]
     }
