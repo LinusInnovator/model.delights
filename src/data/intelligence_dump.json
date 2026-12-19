@@ -2275,8 +2275,8 @@
     {
       "entity_id": "ent_8c2a7ed0",
       "model_id": "openai/gpt-oss-120b",
-      "pricing_prompt": 9e-08,
-      "pricing_completion": 3.6e-07,
+      "pricing_prompt": 3.7e-08,
+      "pricing_completion": 1.7e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -3581,7 +3581,7 @@
       "entity_id": "ent_33f4b7bc",
       "model_id": "google/gemma-3-27b-it",
       "pricing_prompt": 8e-08,
-      "pricing_completion": 4.5e-07,
+      "pricing_completion": 1.6e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -4045,8 +4045,8 @@
     {
       "entity_id": "ent_84b6d1bc",
       "model_id": "deepseek/deepseek-chat",
-      "pricing_prompt": 3.2e-07,
-      "pricing_completion": 8.9e-07,
+      "pricing_prompt": 2.574e-07,
+      "pricing_completion": 1.0287e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -254344,8 +254344,8 @@
     {
       "entity_id": "ent_c393464a",
       "model_id": "~deepseek/deepseek-flash-latest",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 3.4e-08,
+      "pricing_completion": 7.5e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -341194,8 +341194,8 @@
     {
       "entity_id": "ent_556ac5e9",
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 3.4e-08,
+      "pricing_completion": 7.5e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -351763,6 +351763,36 @@
           "source_id": "openrouter_models_api",
           "alias": "amazon/ergo-1.0:batch",
           "provider": "amazon"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fde2c269",
+      "model_id": "prime-intellect/intellect-4",
+      "pricing_prompt": 1e-07,
+      "pricing_completion": 4e-07,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "prime-intellect/intellect-4",
+          "provider": "prime-intellect"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_a28bf3cf",
+      "model_id": "prime-intellect/intellect-4:free",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "prime-intellect/intellect-4:free",
+          "provider": "prime-intellect"
         }
       ]
     }
