@@ -351840,6 +351840,21 @@
           "provider": "fal.ai"
         }
       ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_glm-5p3-flash-ultrafast",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 5e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+          "provider": "fireworks_ai"
+        }
+      ]
     }
   ]
 }
