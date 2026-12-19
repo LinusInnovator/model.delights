@@ -254344,8 +254344,8 @@
     {
       "entity_id": "ent_c393464a",
       "model_id": "~deepseek/deepseek-flash-latest",
-      "pricing_prompt": 3.4e-08,
-      "pricing_completion": 7.5e-07,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -341194,8 +341194,8 @@
     {
       "entity_id": "ent_556ac5e9",
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
-      "pricing_prompt": 3.4e-08,
-      "pricing_completion": 7.5e-07,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -351793,6 +351793,51 @@
           "source_id": "openrouter_models_api",
           "alias": "prime-intellect/intellect-4:free",
           "provider": "prime-intellect"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_f3c013c2",
+      "model_id": "meta/muse-glimmer-1.5",
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "meta/muse-glimmer-1.5",
+          "provider": "meta"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_a7e5572c",
+      "model_id": "qwen/qwen4-35b-a3b:batch",
+      "pricing_prompt": 3e-08,
+      "pricing_completion": 1.8e-07,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "qwen/qwen4-35b-a3b:batch",
+          "provider": "qwen"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_223a70ae",
+      "model_id": "meta/muse-video-2/video-to-video",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "image,text",
+      "modalities_out": "video",
+      "events": [
+        {
+          "source_id": "fal_models_api",
+          "alias": "meta/muse-video-2/video-to-video",
+          "provider": "fal.ai"
         }
       ]
     }
