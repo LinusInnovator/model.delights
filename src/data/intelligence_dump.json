@@ -77134,8 +77134,8 @@
     {
       "entity_id": "ent_a5a1f87b",
       "model_id": "deepseek/deepseek-v4-pro",
-      "pricing_prompt": 8.88188e-07,
-      "pricing_completion": 1.5082e-06,
+      "pricing_prompt": 6.9473e-07,
+      "pricing_completion": 1.531e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -182869,8 +182869,8 @@
     {
       "entity_id": "ent_c11bf04a",
       "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-      "pricing_prompt": 2e-07,
-      "pricing_completion": 9e-07,
+      "pricing_prompt": 1e-07,
+      "pricing_completion": 4.5e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -353578,6 +353578,81 @@
           "source_id": "arxiv_cs_ai",
           "alias": "https://arxiv.org/abs/2611.28103",
           "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_4726c92a",
+      "model_id": "openai/gpt-6.2-cyber",
+      "pricing_prompt": 4e-05,
+      "pricing_completion": 0.0002,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "openai/gpt-6.2-cyber",
+          "provider": "openai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_40c1371f",
+      "model_id": "anthropic/claude-opus-5.6",
+      "pricing_prompt": 4e-06,
+      "pricing_completion": 2e-05,
+      "modalities_in": "text,image,file",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "anthropic/claude-opus-5.6",
+          "provider": "anthropic"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_75efd3d7",
+      "model_id": "anthropic/claude-sonnet-5.6",
+      "pricing_prompt": 2e-06,
+      "pricing_completion": 1e-05,
+      "modalities_in": "text,image,file",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "anthropic/claude-sonnet-5.6",
+          "provider": "anthropic"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_6a5ba3fe",
+      "model_id": "subquadratic/subq-savant-1.5",
+      "pricing_prompt": 5e-08,
+      "pricing_completion": 2.5e-07,
+      "modalities_in": "text,image,file",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "subquadratic/subq-savant-1.5",
+          "provider": "subquadratic"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_6ab72ff6-1348-4a03-a880-4309ec863bf9",
+      "model_id": "Scout Signal: 70 of our most helpful tips and prompts of 2026",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "provider": "Google"
         }
       ]
     }
