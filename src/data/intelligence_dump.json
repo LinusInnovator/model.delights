@@ -77134,8 +77134,8 @@
     {
       "entity_id": "ent_a5a1f87b",
       "model_id": "deepseek/deepseek-v4-pro",
-      "pricing_prompt": 7.843e-07,
-      "pricing_completion": 1.5734e-06,
+      "pricing_prompt": 6.6093e-07,
+      "pricing_completion": 1.5604e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -351754,8 +351754,8 @@
     {
       "entity_id": "ent_6592f28d",
       "model_id": "amazon/ergo-1.0:batch",
-      "pricing_prompt": 4.7e-07,
-      "pricing_completion": 1.467e-06,
+      "pricing_prompt": 4.48e-07,
+      "pricing_completion": 1.357e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -357688,6 +357688,21 @@
           "source_id": "arxiv_cs_ai",
           "alias": "https://arxiv.org/abs/2612.10888",
           "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_f8125e61",
+      "model_id": "scaledown/toolcall-fast",
+      "pricing_prompt": 4e-08,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "scaledown/toolcall-fast",
+          "provider": "scaledown"
         }
       ]
     }
