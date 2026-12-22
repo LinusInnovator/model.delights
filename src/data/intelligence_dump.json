@@ -353655,6 +353655,81 @@
           "provider": "Google"
         }
       ]
+    },
+    {
+      "entity_id": "ent_c1ee6f47",
+      "model_id": "alibaba/happy-wan/prime/image-to-video",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "image,text",
+      "modalities_out": "video",
+      "events": [
+        {
+          "source_id": "fal_models_api",
+          "alias": "alibaba/happy-wan/prime/image-to-video",
+          "provider": "fal.ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_minimax-m3p1-flash-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot",
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-opus-5-6",
+      "model_id": "databricks/system.ai.claude-opus-5-6",
+      "pricing_prompt": 4e-06,
+      "pricing_completion": 2e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-opus-5-6",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-sonnet-5-6",
+      "model_id": "databricks/system.ai.claude-sonnet-5-6",
+      "pricing_prompt": 2e-06,
+      "pricing_completion": 1e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-sonnet-5-6",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gemini-helium",
+      "model_id": "databricks/system.ai.gemini-helium",
+      "pricing_prompt": 1.5e-06,
+      "pricing_completion": 7.5e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gemini-helium",
+          "provider": "databricks"
+        }
+      ]
     }
   ]
 }
