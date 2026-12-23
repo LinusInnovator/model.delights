@@ -53494,8 +53494,8 @@
     {
       "entity_id": "ent_5e797b2a",
       "model_id": "z-ai/glm-5.1",
-      "pricing_prompt": 9.66e-07,
-      "pricing_completion": 3.036e-06,
+      "pricing_prompt": 1.25e-06,
+      "pricing_completion": 4e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -342859,8 +342859,8 @@
     {
       "entity_id": "ent_68d08662",
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "pricing_prompt": 5e-08,
-      "pricing_completion": 2e-07,
+      "pricing_prompt": 2.4e-08,
+      "pricing_completion": 9.1e-08,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -346069,8 +346069,8 @@
     {
       "entity_id": "ent_77503671",
       "model_id": "juice/juice-1",
-      "pricing_prompt": 3.2e-06,
-      "pricing_completion": 1.76e-05,
+      "pricing_prompt": 4e-06,
+      "pricing_completion": 2.2e-05,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -351754,8 +351754,8 @@
     {
       "entity_id": "ent_6592f28d",
       "model_id": "amazon/ergo-1.0:batch",
-      "pricing_prompt": 4.48e-07,
-      "pricing_completion": 1.357e-06,
+      "pricing_prompt": 4.85e-07,
+      "pricing_completion": 1.466e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -357718,6 +357718,21 @@
           "source_id": "openrouter_models_api",
           "alias": "google/gemini-nano-banana-3:batch",
           "provider": "google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_c9b84e4d",
+      "model_id": "google/gemini-3.8-flash-tts",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "image",
+      "events": [
+        {
+          "source_id": "fal_models_api",
+          "alias": "google/gemini-3.8-flash-tts",
+          "provider": "fal.ai"
         }
       ]
     }
