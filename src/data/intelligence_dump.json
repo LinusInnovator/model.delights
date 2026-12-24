@@ -141649,8 +141649,8 @@
     {
       "entity_id": "ent_87d95fb3",
       "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "pricing_prompt": 2.5e-07,
-      "pricing_completion": 2e-06,
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -319354,8 +319354,8 @@
     {
       "entity_id": "ent_2e73c164",
       "model_id": "tencent/hy4-flash",
-      "pricing_prompt": 7e-08,
-      "pricing_completion": 2.81e-07,
+      "pricing_prompt": 3.5e-08,
+      "pricing_completion": 1.405e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -357733,6 +357733,21 @@
           "source_id": "fal_models_api",
           "alias": "google/gemini-3.8-flash-tts",
           "provider": "fal.ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_404b030b",
+      "model_id": "tencent/hy4.1-flash",
+      "pricing_prompt": 3.5e-08,
+      "pricing_completion": 1.405e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "tencent/hy4.1-flash",
+          "provider": "tencent"
         }
       ]
     }
