@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -359368,6 +359368,21 @@
           "source_id": "arxiv_cs_ai",
           "alias": "https://arxiv.org/abs/2612.37544",
           "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_5249ed19",
+      "model_id": "moonshotai/kimi-k3.2-flash",
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "moonshotai/kimi-k3.2-flash",
+          "provider": "moonshotai"
         }
       ]
     }
