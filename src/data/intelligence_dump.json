@@ -251899,8 +251899,8 @@
     {
       "entity_id": "ent_7bb52967",
       "model_id": "deepseek/deepseek-v4.1-flash",
-      "pricing_prompt": 1.3e-07,
-      "pricing_completion": 5.9e-07,
+      "pricing_prompt": 5e-08,
+      "pricing_completion": 2.4e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -359383,6 +359383,21 @@
           "source_id": "openrouter_models_api",
           "alias": "moonshotai/kimi-k3.2-flash",
           "provider": "moonshotai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_models_hy4p1-flash",
+      "model_id": "fireworks_ai/accounts/fireworks/models/hy4p1-flash",
+      "pricing_prompt": 7e-08,
+      "pricing_completion": 2.81e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/models/hy4p1-flash",
+          "provider": "fireworks_ai"
         }
       ]
     }
