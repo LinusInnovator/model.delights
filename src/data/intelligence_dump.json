@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -351889,8 +351889,8 @@
     {
       "entity_id": "ent_ef79a0da",
       "model_id": "~moonshotai/kimi-pro-latest:tee",
-      "pricing_prompt": 4e-06,
-      "pricing_completion": 2e-05,
+      "pricing_prompt": 2e-06,
+      "pricing_completion": 1e-05,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -351904,8 +351904,8 @@
     {
       "entity_id": "ent_759974e7",
       "model_id": "moonshotai/kimi-k3.1-pro:tee",
-      "pricing_prompt": 4e-06,
-      "pricing_completion": 2e-05,
+      "pricing_prompt": 2e-06,
+      "pricing_completion": 1e-05,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -361018,6 +361018,66 @@
           "source_id": "arxiv_cs_ai",
           "alias": "https://arxiv.org/abs/2612.37206",
           "provider": "arXiv"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_93b5aeae",
+      "model_id": "qwen/qwen3-coder-next:tee",
+      "pricing_prompt": 1.1e-07,
+      "pricing_completion": 8e-07,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "qwen/qwen3-coder-next:tee",
+          "provider": "qwen"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_140ee516",
+      "model_id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "pricing_prompt": 1.7e-07,
+      "pricing_completion": 6.5e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+          "provider": "qwen"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_65e4acd4",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "pricing_prompt": 1e-07,
+      "pricing_completion": 3.2e-07,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "provider": "qwen"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_4df0d288",
+      "model_id": "mistralai/mistral-nemo:tee",
+      "pricing_prompt": 3e-08,
+      "pricing_completion": 3e-08,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "mistralai/mistral-nemo:tee",
+          "provider": "mistralai"
         }
       ]
     }
