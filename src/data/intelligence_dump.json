@@ -53494,8 +53494,8 @@
     {
       "entity_id": "ent_5e797b2a",
       "model_id": "z-ai/glm-5.1",
-      "pricing_prompt": 9.66e-07,
-      "pricing_completion": 3.036e-06,
+      "pricing_prompt": 1.95e-06,
+      "pricing_completion": 6.2e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -334684,8 +334684,8 @@
     {
       "entity_id": "ent_d1210509",
       "model_id": "z-ai/glm-5.1:tee",
-      "pricing_prompt": 1.25e-06,
-      "pricing_completion": 4e-06,
+      "pricing_prompt": 1.95e-06,
+      "pricing_completion": 6.2e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -336379,8 +336379,8 @@
     {
       "entity_id": "ent_2490cf7f",
       "model_id": "amazon/ergo-1.0:tee",
-      "pricing_prompt": 8.5e-07,
-      "pricing_completion": 2.65e-06,
+      "pricing_prompt": 1.6e-06,
+      "pricing_completion": 5.05e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -351889,8 +351889,8 @@
     {
       "entity_id": "ent_ef79a0da",
       "model_id": "~moonshotai/kimi-pro-latest:tee",
-      "pricing_prompt": 2e-06,
-      "pricing_completion": 1e-05,
+      "pricing_prompt": 2.7e-06,
+      "pricing_completion": 1.35e-05,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -351904,8 +351904,8 @@
     {
       "entity_id": "ent_759974e7",
       "model_id": "moonshotai/kimi-k3.1-pro:tee",
-      "pricing_prompt": 2e-06,
-      "pricing_completion": 1e-05,
+      "pricing_prompt": 2.7e-06,
+      "pricing_completion": 1.35e-05,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -359404,8 +359404,8 @@
     {
       "entity_id": "ent_b9f4d4a0",
       "model_id": "tencent/hy4.1-flash:tee",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 6e-07,
+      "pricing_completion": 2.4e-06,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -361084,8 +361084,8 @@
     {
       "entity_id": "ent_a1e0cdb4",
       "model_id": "deepseek/deepseek-v3.2:tee",
-      "pricing_prompt": 2.6e-07,
-      "pricing_completion": 4.2e-07,
+      "pricing_prompt": 1.42e-06,
+      "pricing_completion": 4.7e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -361099,8 +361099,8 @@
     {
       "entity_id": "ent_9ca58771",
       "model_id": "openai/gpt-oss-120b:tee",
-      "pricing_prompt": 9e-08,
-      "pricing_completion": 3.6e-07,
+      "pricing_prompt": 1.2e-07,
+      "pricing_completion": 5e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -361108,6 +361108,21 @@
           "source_id": "openrouter_models_api",
           "alias": "openai/gpt-oss-120b:tee",
           "provider": "openai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_e55e5916",
+      "model_id": "meta/muse-glimmer-1.5:tee",
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "meta/muse-glimmer-1.5:tee",
+          "provider": "meta"
         }
       ]
     }
