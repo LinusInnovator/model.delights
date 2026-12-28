@@ -2365,8 +2365,8 @@
     {
       "entity_id": "ent_3fd72869",
       "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7e-08,
+      "pricing_completion": 2.8e-07,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -332599,8 +332599,8 @@
     {
       "entity_id": "ent_6cbbe98a",
       "model_id": "qwen/qwen4-35b-a3b",
-      "pricing_prompt": 6e-08,
-      "pricing_completion": 3.6e-07,
+      "pricing_prompt": 2e-08,
+      "pricing_completion": 1.5e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -361123,6 +361123,21 @@
           "source_id": "openrouter_models_api",
           "alias": "meta/muse-glimmer-1.5:tee",
           "provider": "meta"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_glm-5p4-spot",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p4-spot",
+      "pricing_prompt": 7e-07,
+      "pricing_completion": 2.2e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/glm-5p4-spot",
+          "provider": "fireworks_ai"
         }
       ]
     }
