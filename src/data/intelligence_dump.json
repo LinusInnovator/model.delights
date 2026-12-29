@@ -158419,8 +158419,8 @@
     {
       "entity_id": "ent_0e606587",
       "model_id": "z-ai/glm-5.2",
-      "pricing_prompt": 6.2e-07,
-      "pricing_completion": 2.42e-06,
+      "pricing_prompt": 6.5e-08,
+      "pricing_completion": 5.2e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -332599,8 +332599,8 @@
     {
       "entity_id": "ent_6cbbe98a",
       "model_id": "qwen/qwen4-35b-a3b",
-      "pricing_prompt": 2e-08,
-      "pricing_completion": 1.5e-07,
+      "pricing_prompt": 6e-08,
+      "pricing_completion": 3.6e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -361168,6 +361168,21 @@
           "source_id": "litellm_global_map",
           "alias": "databricks/system.ai.claude-fable-5-2-pre-efs-zdr",
           "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_e8edce88-7fd4-4e9d-a47f-e689a46caea3",
+      "model_id": "Scout Signal: 60 of our biggest announcements in 2026",
+      "pricing_prompt": 0.0,
+      "pricing_completion": 0.0,
+      "modalities_in": "",
+      "modalities_out": "",
+      "events": [
+        {
+          "source_id": "google_ai_blog",
+          "alias": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "provider": "Google"
         }
       ]
     }
