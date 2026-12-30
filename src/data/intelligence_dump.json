@@ -251899,8 +251899,8 @@
     {
       "entity_id": "ent_7bb52967",
       "model_id": "deepseek/deepseek-v4.1-flash",
-      "pricing_prompt": 5e-08,
-      "pricing_completion": 2.4e-07,
+      "pricing_prompt": 1.3e-07,
+      "pricing_completion": 5.9e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -361212,6 +361212,51 @@
         {
           "source_id": "litellm_global_map",
           "alias": "fireworks_ai/accounts/fireworks/models/drex",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_models_ultramarine-1p5-flash",
+      "model_id": "fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash",
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_models_kimi-k3p2-flash",
+      "model_id": "fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash",
+      "pricing_prompt": 3e-07,
+      "pricing_completion": 1.2e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash",
+          "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_models_nemotron-3p5-super-vl",
+      "model_id": "fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl",
+      "pricing_prompt": 2e-07,
+      "pricing_completion": 5e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl",
           "provider": "fireworks_ai"
         }
       ]
