@@ -225214,8 +225214,8 @@
     {
       "entity_id": "ent_16c4a957",
       "model_id": "z-ai/glm-5.3",
-      "pricing_prompt": 4.5e-07,
-      "pricing_completion": 2e-06,
+      "pricing_prompt": 7.74e-08,
+      "pricing_completion": 1.554e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 7.5e-08,
-      "pricing_completion": 3e-07,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -361183,6 +361183,21 @@
           "source_id": "google_ai_blog",
           "alias": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
           "provider": "Google"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_fireworks_ai_fireworks_ai_accounts_fireworks_routers_muse-spark-open-ultrafast",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast",
+      "pricing_prompt": 3.125e-06,
+      "pricing_completion": 1.0625e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast",
+          "provider": "fireworks_ai"
         }
       ]
     }
