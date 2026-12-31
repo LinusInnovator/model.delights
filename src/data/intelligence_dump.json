@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -351754,8 +351754,8 @@
     {
       "entity_id": "ent_6592f28d",
       "model_id": "amazon/ergo-1.0:batch",
-      "pricing_prompt": 4.77e-07,
-      "pricing_completion": 1.427e-06,
+      "pricing_prompt": 4.4e-07,
+      "pricing_completion": 1.317e-06,
       "modalities_in": "text",
       "modalities_out": "text",
       "events": [
@@ -351919,9 +351919,9 @@
     {
       "entity_id": "ent_0b96cc16",
       "model_id": "~z-ai/glm-latest:tee",
-      "pricing_prompt": 1.8e-06,
-      "pricing_completion": 5.75e-06,
-      "modalities_in": "text",
+      "pricing_prompt": 1.4e-06,
+      "pricing_completion": 4.4e-06,
+      "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
         {
@@ -361318,6 +361318,21 @@
           "source_id": "litellm_global_map",
           "alias": "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-spot",
           "provider": "fireworks_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_eb9f862d",
+      "model_id": "z-ai/glm-5.4:tee",
+      "pricing_prompt": 1.4e-06,
+      "pricing_completion": 4.4e-06,
+      "modalities_in": "text,image,video",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "z-ai/glm-5.4:tee",
+          "provider": "z-ai"
         }
       ]
     }
