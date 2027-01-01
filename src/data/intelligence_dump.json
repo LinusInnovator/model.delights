@@ -49294,8 +49294,8 @@
     {
       "entity_id": "ent_1696e0b6",
       "model_id": "google/gemma-4-26b-a4b-it",
-      "pricing_prompt": 3.2878e-08,
-      "pricing_completion": 1.20553e-07,
+      "pricing_prompt": 4.55e-08,
+      "pricing_completion": 2.21e-07,
       "modalities_in": "image,text,video",
       "modalities_out": "text",
       "events": [
@@ -193849,8 +193849,8 @@
     {
       "entity_id": "ent_56f95377",
       "model_id": "google/gemini-3.6-flash",
-      "pricing_prompt": 7.5e-07,
-      "pricing_completion": 3.75e-06,
+      "pricing_prompt": 1.5e-06,
+      "pricing_completion": 7.5e-06,
       "modalities_in": "text,image,video,file,audio",
       "modalities_out": "text",
       "events": [
@@ -201469,8 +201469,8 @@
     {
       "entity_id": "ent_6aeccc85",
       "model_id": "google/gemini-3.6-flash:batch",
-      "pricing_prompt": 3.75e-07,
-      "pricing_completion": 1.875e-06,
+      "pricing_prompt": 7.5e-07,
+      "pricing_completion": 3.75e-06,
       "modalities_in": "text,image,video,file,audio",
       "modalities_out": "text",
       "events": [
@@ -219214,8 +219214,8 @@
     {
       "entity_id": "ent_e4445fcd",
       "model_id": "google/gemini-3.7-flash",
-      "pricing_prompt": 7.5e-07,
-      "pricing_completion": 3.75e-06,
+      "pricing_prompt": 1.5e-06,
+      "pricing_completion": 7.5e-06,
       "modalities_in": "text,image,video,file,audio",
       "modalities_out": "text",
       "events": [
@@ -219229,8 +219229,8 @@
     {
       "entity_id": "ent_393419f0",
       "model_id": "google/gemini-3.7-flash:batch",
-      "pricing_prompt": 3.75e-07,
-      "pricing_completion": 1.875e-06,
+      "pricing_prompt": 7.5e-07,
+      "pricing_completion": 3.75e-06,
       "modalities_in": "text,image,video,file,audio",
       "modalities_out": "text",
       "events": [
@@ -243799,8 +243799,8 @@
     {
       "entity_id": "ent_c3ecc758",
       "model_id": "google/gemini-3.8-flash",
-      "pricing_prompt": 8.25e-07,
-      "pricing_completion": 4.125e-06,
+      "pricing_prompt": 1.65e-06,
+      "pricing_completion": 8.25e-06,
       "modalities_in": "text,image,video,file,audio",
       "modalities_out": "text",
       "events": [
@@ -243814,8 +243814,8 @@
     {
       "entity_id": "ent_86163f4c",
       "model_id": "google/gemini-3.8-flash:batch",
-      "pricing_prompt": 3.75e-07,
-      "pricing_completion": 1.875e-06,
+      "pricing_prompt": 7.5e-07,
+      "pricing_completion": 3.75e-06,
       "modalities_in": "text,image,video,file,audio",
       "modalities_out": "text",
       "events": [
@@ -254344,8 +254344,8 @@
     {
       "entity_id": "ent_c393464a",
       "model_id": "~deepseek/deepseek-flash-latest",
-      "pricing_prompt": 3e-08,
-      "pricing_completion": 1.2e-07,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -298339,8 +298339,8 @@
     {
       "entity_id": "ent_a5a7a82e",
       "model_id": "minimax/minimax-m3.1-flash",
-      "pricing_prompt": 1.5e-07,
-      "pricing_completion": 6e-07,
+      "pricing_prompt": 7.5e-08,
+      "pricing_completion": 3e-07,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
       "events": [
@@ -341194,8 +341194,8 @@
     {
       "entity_id": "ent_556ac5e9",
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
-      "pricing_prompt": 3e-08,
-      "pricing_completion": 1.2e-07,
+      "pricing_prompt": 1.5e-07,
+      "pricing_completion": 6e-07,
       "modalities_in": "text,image",
       "modalities_out": "text",
       "events": [
@@ -362263,6 +362263,21 @@
           "source_id": "litellm_global_map",
           "alias": "together_ai/moonshotai/Kimi-K3.1-Pro-spot",
           "provider": "together_ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_3acb9413",
+      "model_id": "river/river-1-base",
+      "pricing_prompt": 1e-06,
+      "pricing_completion": 5e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "openrouter_models_api",
+          "alias": "river/river-1-base",
+          "provider": "river"
         }
       ]
     }
