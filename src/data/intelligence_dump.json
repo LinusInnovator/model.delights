@@ -78799,7 +78799,7 @@
     {
       "entity_id": "ent_07f8e452",
       "model_id": "qwen/qwen3.6-27b",
-      "pricing_prompt": 4.5e-07,
+      "pricing_prompt": 3.2e-07,
       "pricing_completion": 3.2e-06,
       "modalities_in": "text,image,video",
       "modalities_out": "text",
@@ -361333,6 +361333,921 @@
           "source_id": "openrouter_models_api",
           "alias": "z-ai/glm-5.4:tee",
           "provider": "z-ai"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.bge-large-en",
+      "model_id": "databricks/system.ai.bge-large-en",
+      "pricing_prompt": 1.0003e-07,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.bge-large-en",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-fable-5",
+      "model_id": "databricks/system.ai.claude-fable-5",
+      "pricing_prompt": 9.99999e-06,
+      "pricing_completion": 5.000002e-05,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-fable-5",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-fable-5-1",
+      "model_id": "databricks/system.ai.claude-fable-5-1",
+      "pricing_prompt": 9.99999e-06,
+      "pricing_completion": 5.000002e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-fable-5-1",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-haiku-4-5",
+      "model_id": "databricks/system.ai.claude-haiku-4-5",
+      "pricing_prompt": 1.00002e-06,
+      "pricing_completion": 5.00003e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-haiku-4-5",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-haiku-5-5",
+      "model_id": "databricks/system.ai.claude-haiku-5-5",
+      "pricing_prompt": 1.0003e-07,
+      "pricing_completion": 5.0001e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-haiku-5-5",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-opus-4-1",
+      "model_id": "databricks/system.ai.claude-opus-4-1",
+      "pricing_prompt": 1.500002e-05,
+      "pricing_completion": 7.500003e-05,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-opus-4-1",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-opus-4-5",
+      "model_id": "databricks/system.ai.claude-opus-4-5",
+      "pricing_prompt": 5.00003e-06,
+      "pricing_completion": 2.500001e-05,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-opus-4-5",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-opus-4-6",
+      "model_id": "databricks/system.ai.claude-opus-4-6",
+      "pricing_prompt": 5.00003e-06,
+      "pricing_completion": 2.500001e-05,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-opus-4-6",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-opus-4-7",
+      "model_id": "databricks/system.ai.claude-opus-4-7",
+      "pricing_prompt": 5.00003e-06,
+      "pricing_completion": 2.500001e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-opus-4-7",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-opus-4-8",
+      "model_id": "databricks/system.ai.claude-opus-4-8",
+      "pricing_prompt": 5.00003e-06,
+      "pricing_completion": 2.500001e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-opus-4-8",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-opus-5",
+      "model_id": "databricks/system.ai.claude-opus-5",
+      "pricing_prompt": 5.00003e-06,
+      "pricing_completion": 2.500001e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-opus-5",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-opus-5-5",
+      "model_id": "databricks/system.ai.claude-opus-5-5",
+      "pricing_prompt": 4.00001e-06,
+      "pricing_completion": 1.999998e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-opus-5-5",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-sonnet-4-5",
+      "model_id": "databricks/system.ai.claude-sonnet-4-5",
+      "pricing_prompt": 2.99999e-06,
+      "pricing_completion": 1.500002e-05,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-sonnet-4-5",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-sonnet-4-6",
+      "model_id": "databricks/system.ai.claude-sonnet-4-6",
+      "pricing_prompt": 2.99999e-06,
+      "pricing_completion": 1.500002e-05,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-sonnet-4-6",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-sonnet-5",
+      "model_id": "databricks/system.ai.claude-sonnet-5",
+      "pricing_prompt": 1.99997e-06,
+      "pricing_completion": 9.99999e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-sonnet-5",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.claude-sonnet-5-5",
+      "model_id": "databricks/system.ai.claude-sonnet-5-5",
+      "pricing_prompt": 1.99997e-06,
+      "pricing_completion": 9.99999e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.claude-sonnet-5-5",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.deepseek-v4-1-flash-1017",
+      "model_id": "databricks/system.ai.deepseek-v4-1-flash-1017",
+      "pricing_prompt": 3.0002e-07,
+      "pricing_completion": 1.20001e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.deepseek-v4-1-flash-1017",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.deepseek-v4-1-flash-1017-fast",
+      "model_id": "databricks/system.ai.deepseek-v4-1-flash-1017-fast",
+      "pricing_prompt": 5.9997e-07,
+      "pricing_completion": 2.40002e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.deepseek-v4-1-flash-1017-fast",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.deepseek-v4-1-flash-1214",
+      "model_id": "databricks/system.ai.deepseek-v4-1-flash-1214",
+      "pricing_prompt": 2.4997e-07,
+      "pricing_completion": 1.00002e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.deepseek-v4-1-flash-1214",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.deepseek-v4-1-flash-1214-fast",
+      "model_id": "databricks/system.ai.deepseek-v4-1-flash-1214-fast",
+      "pricing_prompt": 5.0001e-07,
+      "pricing_completion": 1.99997e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.deepseek-v4-1-flash-1214-fast",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gemini-3-1-flash-lite",
+      "model_id": "databricks/system.ai.gemini-3-1-flash-lite",
+      "pricing_prompt": 3.1248e-07,
+      "pricing_completion": 1.87502e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gemini-3-1-flash-lite",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gemini-3-1-pro",
+      "model_id": "databricks/system.ai.gemini-3-1-pro",
+      "pricing_prompt": 2.49998e-06,
+      "pricing_completion": 1.500002e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gemini-3-1-pro",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gemini-3-5-flash",
+      "model_id": "databricks/system.ai.gemini-3-5-flash",
+      "pricing_prompt": 1.87502e-06,
+      "pricing_completion": 1.124998e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gemini-3-5-flash",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gemini-3-5-flash-lite",
+      "model_id": "databricks/system.ai.gemini-3-5-flash-lite",
+      "pricing_prompt": 3.7499e-07,
+      "pricing_completion": 3.12501e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gemini-3-5-flash-lite",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gemini-3-7-flash",
+      "model_id": "databricks/system.ai.gemini-3-7-flash",
+      "pricing_prompt": 7.4998e-07,
+      "pricing_completion": 3.74997e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gemini-3-7-flash",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gemini-3-8-flash",
+      "model_id": "databricks/system.ai.gemini-3-8-flash",
+      "pricing_prompt": 7.4998e-07,
+      "pricing_completion": 3.74997e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gemini-3-8-flash",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gemini-3-flash",
+      "model_id": "databricks/system.ai.gemini-3-flash",
+      "pricing_prompt": 6.2503e-07,
+      "pricing_completion": 3.74997e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gemini-3-flash",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gemma-3-12b",
+      "model_id": "databricks/system.ai.gemma-3-12b",
+      "pricing_prompt": 1.5001e-07,
+      "pricing_completion": 5.0001e-07,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gemma-3-12b",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.glm-5-2",
+      "model_id": "databricks/system.ai.glm-5-2",
+      "pricing_prompt": 1.4e-06,
+      "pricing_completion": 4.39999e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.glm-5-2",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.glm-5-3",
+      "model_id": "databricks/system.ai.glm-5-3",
+      "pricing_prompt": 1.4e-06,
+      "pricing_completion": 4.39999e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.glm-5-3",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.glm-5-3-flash",
+      "model_id": "databricks/system.ai.glm-5-3-flash",
+      "pricing_prompt": 1.5001e-07,
+      "pricing_completion": 5.0001e-07,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.glm-5-3-flash",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.glm-5-4",
+      "model_id": "databricks/system.ai.glm-5-4",
+      "pricing_prompt": 1.4e-06,
+      "pricing_completion": 4.39999e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.glm-5-4",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-5-1",
+      "model_id": "databricks/system.ai.gpt-5-1",
+      "pricing_prompt": 1.24999e-06,
+      "pricing_completion": 9.99999e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-5-1",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-5-2",
+      "model_id": "databricks/system.ai.gpt-5-2",
+      "pricing_prompt": 1.75e-06,
+      "pricing_completion": 1.4e-05,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-5-2",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-5-4",
+      "model_id": "databricks/system.ai.gpt-5-4",
+      "pricing_prompt": 2.49998e-06,
+      "pricing_completion": 1.500002e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-5-4",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-5-4-mini",
+      "model_id": "databricks/system.ai.gpt-5-4-mini",
+      "pricing_prompt": 7.4998e-07,
+      "pricing_completion": 4.50002e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-5-4-mini",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-5-4-nano",
+      "model_id": "databricks/system.ai.gpt-5-4-nano",
+      "pricing_prompt": 1.9999e-07,
+      "pricing_completion": 1.24999e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-5-4-nano",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-5-6-luna",
+      "model_id": "databricks/system.ai.gpt-5-6-luna",
+      "pricing_prompt": 1.9999e-07,
+      "pricing_completion": 1.20001e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-5-6-luna",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-5-6-sol",
+      "model_id": "databricks/system.ai.gpt-5-6-sol",
+      "pricing_prompt": 5.00003e-06,
+      "pricing_completion": 2.999997e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-5-6-sol",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-5-6-terra",
+      "model_id": "databricks/system.ai.gpt-5-6-terra",
+      "pricing_prompt": 1.99997e-06,
+      "pricing_completion": 1.200003e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-5-6-terra",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-6-1-terra",
+      "model_id": "databricks/system.ai.gpt-6-1-terra",
+      "pricing_prompt": 1.00002e-06,
+      "pricing_completion": 5.00003e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-6-1-terra",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-6-astra",
+      "model_id": "databricks/system.ai.gpt-6-astra",
+      "pricing_prompt": 9.99999e-06,
+      "pricing_completion": 5.000002e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-6-astra",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-oss-120b",
+      "model_id": "databricks/system.ai.gpt-oss-120b",
+      "pricing_prompt": 1.5001e-07,
+      "pricing_completion": 5.9997e-07,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-oss-120b",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gpt-oss-20b",
+      "model_id": "databricks/system.ai.gpt-oss-20b",
+      "pricing_prompt": 7e-08,
+      "pricing_completion": 3.0002e-07,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gpt-oss-20b",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.grok-4-6",
+      "model_id": "databricks/system.ai.grok-4-6",
+      "pricing_prompt": 1.99998e-06,
+      "pricing_completion": 6.00001e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.grok-4-6",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.grok-4-7",
+      "model_id": "databricks/system.ai.grok-4-7",
+      "pricing_prompt": 1.99998e-06,
+      "pricing_completion": 6.00001e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.grok-4-7",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.gte-large-en",
+      "model_id": "databricks/system.ai.gte-large-en",
+      "pricing_prompt": 1.2999e-07,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.gte-large-en",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.kimi-k3-1-pro",
+      "model_id": "databricks/system.ai.kimi-k3-1-pro",
+      "pricing_prompt": 1.99997e-06,
+      "pricing_completion": 9.99999e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.kimi-k3-1-pro",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.kimi-k3-1-pro-fast",
+      "model_id": "databricks/system.ai.kimi-k3-1-pro-fast",
+      "pricing_prompt": 4.00001e-06,
+      "pricing_completion": 1.999998e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.kimi-k3-1-pro-fast",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.llama-4-maverick",
+      "model_id": "databricks/system.ai.llama-4-maverick",
+      "pricing_prompt": 5.0001e-07,
+      "pricing_completion": 1.50003e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.llama-4-maverick",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.meta-llama-3-1-8b-instruct",
+      "model_id": "databricks/system.ai.meta-llama-3-1-8b-instruct",
+      "pricing_prompt": 1.5001e-07,
+      "pricing_completion": 4.5003e-07,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.meta-llama-3-1-8b-instruct",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.meta-llama-3-3-70b-instruct",
+      "model_id": "databricks/system.ai.meta-llama-3-3-70b-instruct",
+      "pricing_prompt": 5.0001e-07,
+      "pricing_completion": 1.50003e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.meta-llama-3-3-70b-instruct",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.openjev-qwen35-4b",
+      "model_id": "databricks/system.ai.openjev-qwen35-4b",
+      "pricing_prompt": 4.2e-08,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.openjev-qwen35-4b",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.qwen3-embedding-0-6b",
+      "model_id": "databricks/system.ai.qwen3-embedding-0-6b",
+      "pricing_prompt": 2.002e-08,
+      "pricing_completion": 0.0,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.qwen3-embedding-0-6b",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.qwen3-next-80b-a3b-instruct",
+      "model_id": "databricks/system.ai.qwen3-next-80b-a3b-instruct",
+      "pricing_prompt": 1.5001e-07,
+      "pricing_completion": 1.20001e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.qwen3-next-80b-a3b-instruct",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.qwen35-122b-a10b",
+      "model_id": "databricks/system.ai.qwen35-122b-a10b",
+      "pricing_prompt": 2.2001e-07,
+      "pricing_completion": 2.20003e-06,
+      "modalities_in": "text",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.qwen35-122b-a10b",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.typesafeai-jev-1-14-0",
+      "model_id": "databricks/system.ai.typesafeai-jev-1-14-0",
+      "pricing_prompt": 4.2e-08,
+      "pricing_completion": 0.0,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.typesafeai-jev-1-14-0",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.databricks-gemini-3-1-flash-image",
+      "model_id": "databricks/system.ai.databricks-gemini-3-1-flash-image",
+      "pricing_prompt": 6.2503e-07,
+      "pricing_completion": 3.74997e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.databricks-gemini-3-1-flash-image",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.databricks-gemini-3-pro-image",
+      "model_id": "databricks/system.ai.databricks-gemini-3-pro-image",
+      "pricing_prompt": 2.49998e-06,
+      "pricing_completion": 1.500002e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.databricks-gemini-3-pro-image",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.databricks-gemini-4-argon",
+      "model_id": "databricks/system.ai.databricks-gemini-4-argon",
+      "pricing_prompt": 5.00003e-06,
+      "pricing_completion": 2.500001e-05,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.databricks-gemini-4-argon",
+          "provider": "databricks"
+        }
+      ]
+    },
+    {
+      "entity_id": "ent_databricks_databricks_system.ai.databricks-gemini-nano-banana-2-1",
+      "model_id": "databricks/system.ai.databricks-gemini-nano-banana-2-1",
+      "pricing_prompt": 1.87502e-06,
+      "pricing_completion": 9.37503e-06,
+      "modalities_in": "text,image",
+      "modalities_out": "text",
+      "events": [
+        {
+          "source_id": "litellm_global_map",
+          "alias": "databricks/system.ai.databricks-gemini-nano-banana-2-1",
+          "provider": "databricks"
         }
       ]
     }
